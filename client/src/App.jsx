@@ -11,6 +11,7 @@ import { useDispatch } from 'react-redux'
 import api from './configs/api'
 import { login, setLoading } from './app/features/authSlice'
 import {Toaster} from 'react-hot-toast'
+import { Analytics } from '@vercel/analytics/react'
 
 
 const App = () => {
@@ -43,6 +44,7 @@ const App = () => {
   return (
     <>
       <Toaster/>
+      <Analytics />
       <Routes>
 
         <Route path='/' element={<Home/>} />
